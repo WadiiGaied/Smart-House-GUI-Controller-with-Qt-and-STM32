@@ -19,8 +19,10 @@ Smart House is a project aimed at controlling the air conditioning and lighting 
 - **Environmental Measurements Display**: Real-time display of temperature and humidity on a Qt interface.
 - **Emergency Alerts**: Sends notifications in case of emergency using an emergency button.
 
+## Demo Video
+
+[▶ Watch the Smart Home Project Demonstration](https://drive.google.com/file/d/1LLw1JASpX5ut3QRcN9QyXxpZS5AAKBUp/view?usp=sharing)
+
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-
